@@ -1,0 +1,17 @@
+{
+	"name": "autisticaf-claude-code-marketplace",
+	"owner": {
+		"name": "Alex Karp",
+		"email": "hello@alexkarp.dev"
+	},
+	"plugins": [
+		{
+			"name": "apple-dev",
+			"source": {
+				"source": "github",
+				"repo": "AutisticAF/claude-code-apple-dev-plugin"
+			},
+			"description": "Apple platform development skills for iOS, macOS, watchOS, tvOS, and visionOS."
+		}
+	]
+}
